@@ -1,0 +1,18 @@
+{
+  "name": "as5600-magnetic-angle-sensor",
+  "version": "0.1.0",
+  "description": "AS5600 magnetic rotary angle sensor extension for micro:bit. I2C absolute angle, magnet status, and rotation events.",
+  "license": "MIT",
+  "dependencies": {
+    "core": "*"
+  },
+  "files": ["as5600.ts", "README.md"],
+  "testFiles": ["tests.ts"],
+  "public": true,
+  "targetVersions": {
+    "target": "4.0.17",
+    "targetId": "microbit"
+  },
+  "supportedTargets": ["microbit"],
+  "preferredEditor": "tsprj"
+}
